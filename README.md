@@ -17,7 +17,7 @@
 
 ## 每日同步与发布
 
-- 每天 01:17 UTC（北京时间和马来西亚时间 09:17）由 GitHub Actions 执行。GitHub 可能延迟调度。
+- 每天 01:17 UTC（北京时间 09:17）由 GitHub Actions 执行。GitHub 可能延迟调度。
 - 主数据源是 [CCF-Deadlines 汇总 YAML](https://ccfddl.com/conference/allconf.yml)。主源不可用或覆盖不足时，尝试读取 [其 GitHub 原始会议文件](https://github.com/ccfddl/ccf-deadlines/tree/main/conference)。
 - 同步脚本挑选主会的下一轮完整论文投稿日期，按源时区换算。上游新增日期标为「聚合已发布」，与已核对的 CFP 日期一致时保留原有的官网核对记录。缺少新一届日期时保留或滚动更新预测。
 - 同步成功后，Actions 将 `site/data.json` 提交至 `main` 并发布静态文件。两种来源都无法提供足够数据时，工作流标记失败，公网保留上次成功快照。页面时间戳记录最后一次成功同步的时间。
