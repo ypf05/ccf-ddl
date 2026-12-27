@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:14:40.893375Z",
+  "updatedAt": "2026-12-27T07:09:15.674079Z",
   "source": "https://ccfddl.com/conference/allconf.yml",
   "conferences": [
     {
@@ -128,16 +128,16 @@
       "name": "EMNLP",
       "year": 2027,
       "area": "NLP",
-      "full": "2027-05-25",
+      "full": "2027-04-05",
       "abstract": "",
-      "status": "estimate",
+      "status": "published",
       "core": true,
-      "url": "https://aclrollingreview.org/dates",
-      "note": "预测最终 ARR 轮次",
-      "fullAt": "2027-05-26T11:59:59Z",
+      "url": "https://2027.emnlp.org/",
+      "note": "ARR Submission",
+      "fullAt": "2027-04-06T11:59:59Z",
       "abstractAt": "",
-      "zone": "AoE",
-      "source": "初始日期（2026-12-10）"
+      "zone": "UTC-12",
+      "source": "CCF-Deadlines 聚合数据（需核对官网）"
     },
     {
       "id": "aaai",
